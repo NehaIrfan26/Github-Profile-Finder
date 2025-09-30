@@ -1,0 +1,137 @@
+.cardContainer {
+  margin-top: 30px;
+  width: 40vw;
+  background-color: #1e1e1e;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;  
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+  color: #fff;
+}
+
+.cardTitle {
+  margin-bottom: 15px;
+}
+
+.img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.info {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.info h3 {
+  margin-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.info p {
+  margin: 8px 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Repos section */
+.repoList {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  width: 100%;
+  /* max-height: 200px;  -- hata do */
+  /* overflow-y: auto;   -- hata do */
+}
+
+.repoList li {
+  background: white;
+  margin: 5px auto;
+  padding: 8px 12px;
+  border-radius: 5px;
+  width: 80%;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.repoList li:hover {
+  background: #f0f8ff;
+}
+
+.repoList a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.profileLink {
+  color: #4cafef;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.profileLink:hover {
+  text-decoration: underline;
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .cardContainer {
+    width: 60vw;
+    padding: 15px;
+  }
+  .repoList li {
+    width: 90%;
+  }
+}
+
+/* Large mobiles / small tablets */
+@media (max-width: 768px) {
+  .cardContainer {
+    width: 80vw;
+    align-items: center;
+    text-align: center;
+  }
+  .info {
+    text-align: center;
+  }
+  .img {
+    width: 100px;
+    height: 100px;
+  }
+  .repoList {
+    max-height: none;  /* 👈 yahan fix */
+  }
+  .repoList li {
+    width: 100%;
+  }
+}
+
+/* Small mobiles */
+@media (max-width: 480px) {
+  .cardContainer {
+    width: 90vw;
+    padding: 12px;
+  }
+  .img {
+    width: 80px;
+    height: 80px;
+  }
+  .info h3 {
+    font-size: 1rem;
+  }
+  .info p {
+    font-size: 0.85rem;
+    margin: 5px 0;
+  }
+  .repoList {
+    max-height: none; /* 👈 yahan bhi fix */
+  }
+  .repoList li {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+}
